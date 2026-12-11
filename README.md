@@ -1,6 +1,6 @@
 <h1 align="center">👋 Hi there, It's me <em>Devanand</em> 😎</h1>
 
-@@<p align="center">
+<p align="center">
   
   <img src="./assets/Banner.png" alt="Banner"/>
   
